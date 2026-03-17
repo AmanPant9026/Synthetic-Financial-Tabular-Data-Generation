@@ -1,0 +1,23 @@
+[33mcommit 99cf4aaf6f7bc3c99d1810a086b1c63387006708[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m)[m
+Author: Aman Pant <pantaman98@gmail.com>
+Date:   Tue Mar 17 17:52:19 2026 +0530
+
+    added results
+
+[33mcommit f2ccf3a4ff0a333de8042613af4a0d04efcecd6d[m
+Author: Aman Pant <pantaman98@gmail.com>
+Date:   Tue Mar 17 17:45:48 2026 +0530
+
+    added results
+
+[33mcommit 90809655a212b519bcb5cc42a6cc6d0c29301e42[m[33m ([m[1;31morigin/main[m[33m)[m
+Author: Aman Pant <pantaman98@gmail.com>
+Date:   Tue Mar 17 13:53:45 2026 +0530
+
+    Convert embedded repos to normal folders
+
+[33mcommit 85dc608f6f582d1d02fedead874bc0110f33c98e[m
+Author: Aman Pant <pantaman98@gmail.com>
+Date:   Tue Mar 17 13:51:14 2026 +0530
+
+    Added all methods to generate synthetic data
